@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p id="hello"></p>
+        <p id="hi"></p>
+        <p id="welcome"></p>
+        <script>
+            class student {
+                constructor(name) {
+                    this.studentname = name; 
+                }
+                static hello() {
+                    return "Hello!!" ;
+                }
+                static welcome(x) {
+                    return "Welceom! " + x.studentname;
+                }
+                hi() {
+                    return "Hi " + this.studentname;
+                }
+            }
+            myname = new student ("Carol");
+            document.getElementById("hello").innerHTML = student.hello();
+            document.getElementById("hi").innerHTML = myname.hi();
+            document.getElementById("welcome").innerHTML = student.welcome(myname);
+        </script>
+    </body>
+</html>
